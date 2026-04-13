@@ -1,0 +1,31 @@
+@import '../styles/animations.css';
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 40px 0 20px;
+}
+
+.catWrapper {
+  animation: dance 1.2s ease-in-out infinite;
+  will-change: transform;
+  cursor: pointer;
+}
+
+.cat {
+  width: 180px;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.shadow {
+  width: 120px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: shadowPulse 1.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
